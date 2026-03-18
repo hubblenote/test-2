@@ -1,0 +1,22 @@
+{
+  "status": "failed",
+  "project": {
+    "id": "test-2",
+    "name": "test",
+    "seedPrompt": "Product objective\nDeliver a lightweight, functional web application that validates the core product idea expressed as \"test\" and establishes the technical foundation for rapid iteration toward a market-ready offering.\n\nTarget users and jobs-to-be-done\nEarly adopters and internal stakeholders who need to evaluate product feasibility quickly. Their primary jobs: explore the initial interface, provide structured feedback, and confirm that the chosen tech stack supports the envisioned user workflows without friction.\n\nValue proposition\nProvide a ready-to-extend scaffold that eliminates boilerplate setup time, enforces quality gates from day one, and lets the team focus entirely on differentiating product features rather than infrastructure plumbing.\n\nScope for next iterations\nFirst iteration: static landing experience with clear navigation structure and placeholder content areas. Second iteration: introduce dynamic data loading, basic user interaction patterns, and route-level code splitting. Third iteration: integrate authentication, persistent state, and an initial API layer.\n\nNon-goals\nDo not build a full production backend or database layer in the initial scaffold phase. Avoid premature optimization, complex animations, or third-party service integrations until the core user journey is validated. Do not introduce a design system beyond the token-based style foundation already in place.\n\nProduct and implementation guardrails\nAll pages must pass Lighthouse accessibility and performance audits at 90 or above. Keep bundle size under 200 KB compressed for initial load. Every new component must have at least one unit test. Lint and type-check must pass with zero warnings before any merge. Do not add runtime dependencies without explicit justification in capabilities.md. Stick to server components by default; use client components only when interactivity requires it.\n\nCommercial success signals\nPositive qualitative feedback from at least five early testers within the first two weeks. Page load time under two seconds on mid-range mobile devices. Deployment pipeline stays green on every push. Stakeholder sign-off on the visual direction after the first review cycle.\n\nNear-term roadmap direction\nWeek one: finalize scaffold, confirm CI pipeline, and deploy the baseline to the provisioned Vercel project. Week two: define and build the primary user-facing page with real content placeholders. Week three: gather feedback, triage issues, and plan the second iteration scope based on observed gaps."
+  },
+  "scaffold": {
+    "lint": "passed",
+    "test": "passed",
+    "build": "passed",
+    "stackMarkers": [
+      "nextjs",
+      "react",
+      "typescript",
+      "tailwind",
+      "vitest",
+      "yarn"
+    ]
+  },
+  "errors": ["FISHBOWL_PAT user zachlloyd only has pull access to hubblenote/test-2 (push: false). Server-side provisioning did not grant push permissions. Changes were pushed to fork zachlloyd/test-2 and PR https://github.com/hubblenote/test-2/pull/1 was created but cannot be merged. Grant zachlloyd write access to hubblenote/test-2 or use a PAT with org-level write permissions."]
+}

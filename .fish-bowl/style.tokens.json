@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "source": {
     "path": ".fish-bowl/style.md",
-    "sha256": "8867d1903a51d155646c3022b3a80d4ca998d0ab7ada0b14b528ef172e4ac1d2"
+    "sha256": "5adc4ae0da8d9356a41c18a166a7a189bdd98be53dd2ddd3bcde9a22003c03c6"
   },
-  "translatedAt": "2026-02-22T23:30:00.000Z",
+  "translatedAt": "2026-03-18T22:11:34.000Z",
   "translator": {
     "kind": "fish-bowl-style-translator-v1",
     "runId": null
